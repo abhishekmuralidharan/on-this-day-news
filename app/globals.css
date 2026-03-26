@@ -1,0 +1,70 @@
+:root {
+  --bg: #0b1220;
+  --card: #121a2b;
+  --text: #e7eefc;
+  --muted: #9bb0d2;
+  --accent: #6ea8fe;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  background: linear-gradient(180deg, #070b14 0%, var(--bg) 55%);
+  color: var(--text);
+}
+
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 18px 48px;
+}
+
+.hero {
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.card {
+  background: rgba(18, 26, 43, 0.75);
+  border: 1px solid rgba(110, 168, 254, 0.18);
+  border-radius: 14px;
+  padding: 14px 14px 12px;
+}
+
+.card a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
